@@ -2,6 +2,15 @@
 
 Welcome to my GitHub profile! I'm a dedicated Flutter developer with over 4 years of experience in mobile application development. I also possess skills in Node.js backend development and have effectively utilized Firebase as a backend service. My journey in software development has been shaped by my involvement in diverse projects for clients. Currently, I'm focusing on bolstering my professional profile by actively working on personal projects and streamlining repetitive tasks through automation.
 
+🌐 **Website:** [fuzailzaman.com](https://fuzailzaman.com)
+
+## ⭐ Featured Work
+
+- **[APIEX](https://apiex.dev)**: A SaaS platform I founded and built solo. Developers define schemas and endpoints in a visual form, and it generates Node.js/TypeScript code, pushes it to GitHub, and delivers Swagger docs and Postman collections.
+- **[Tucker AI](https://apps.apple.com/pk/app/tucker-ai/id6749448418)**: A production Flutter app with 20K+ active users. I led its end-to-end development at Zee Palm.
+- **[SurgeMate Pro](https://play.google.com/store/apps/details?id=com.wisesurgeon.surgemate_plus)**: A surgical workflow app built with Flutter and Firebase for SparkoSol.
+- **[Taqasim](https://apps.apple.com/pk/app/taqasim-saudi-arabia/id6751841773)**: An app by Taqasim Tech (formerly Sharify). I designed and scaled its TypeScript and MongoDB backend APIs and integrated real-time WebSocket features.
+
 ## 🚀 About Me
 Hello there, I'm Mohammad Fuzail Zaman—a Flutter enthusiast and developer. With a solid foundation of over a year in mobile app development, I have honed my skills to craft seamless and user-centric applications. Beyond my expertise in Flutter, I've also ventured into the realm of backend development, specializing in Node.js. My backend proficiency is further enhanced by my adeptness at leveraging Firebase—a versatile backend service.
 
