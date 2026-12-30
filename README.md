@@ -1,9 +1,9 @@
 # Hi, I'm Mohammad Fuzail Zaman! 👋
 
-Welcome to my GitHub profile! I'm a dedicated Flutter developer with over 4 years of experience in mobile application development. I also possess skills in Node.js backend development and have effectively utilized Firebase as a backend service. My journey in software development has been shaped by my involvement in diverse projects for clients. Currently, I'm focusing on bolstering my professional profile by actively working on personal projects and streamlining repetitive tasks through automation.
+Welcome to my GitHub profile! I'm a dedicated Flutter developer with 5+ years of experience in mobile application development. I also possess skills in Node.js backend development and have effectively utilized Firebase as a backend service. My journey in software development has been shaped by my involvement in diverse projects for clients. Currently, I'm focusing on bolstering my professional profile by actively working on personal projects and streamlining repetitive tasks through automation.
 
 ## 🚀 About Me
-Hello there, I'm Mohammad Fuzail Zaman—a Flutter enthusiast and developer. With a solid foundation of over a year in mobile app development, I have honed my skills to craft seamless and user-centric applications. Beyond my expertise in Flutter, I've also ventured into the realm of backend development, specializing in Node.js. My backend proficiency is further enhanced by my adeptness at leveraging Firebase—a versatile backend service.
+Hello there, I'm Mohammad Fuzail Zaman—a Flutter enthusiast and developer. With a solid foundation of 5+ years in mobile app development, I have honed my skills to craft seamless and user-centric applications. Beyond my expertise in Flutter, I've also ventured into the realm of backend development, specializing in Node.js. My backend proficiency is further enhanced by my adeptness at leveraging Firebase—a versatile backend service.
 
 <a href="https://stackoverflow.com/users/19914951/mohammad-fuzail-zaman"><img src="https://stackoverflow.com/users/flair/19914951.png" width="208" height="58" alt="profile for MOHAMMAD FUZAIL ZAMAN at Stack Overflow, Q&amp;A for professional and enthusiast programmers" title="profile for MOHAMMAD FUZAIL ZAMAN at Stack Overflow, Q&amp;A for professional and enthusiast programmers"></a>
 
@@ -22,7 +22,7 @@ My expertise spans a range of areas that contribute to crafting holistic and eff
 - **Figma (Software)**: Familiarity with Figma for collaborative design and prototyping.
 - **Front-End Development**: Proficient in front-end development practices that enhance the overall user experience.
 - **REST APIs**: Skilled in designing and implementing RESTful APIs to facilitate smooth communication between frontend and backend.
-- **Mobile Application Development**: A year's worth of experience in developing mobile applications that cater to diverse needs.
+- **Mobile Application Development**: 5+ years of experience in developing mobile applications that cater to diverse needs.
 - **Object-Oriented Programming (OOP)**: Strong foundation in OOP principles, contributing to well-structured and maintainable codebases.
 
 ## 🔗 Links
@@ -42,7 +42,7 @@ Looking forward to embarking on this exciting journey with you! 😄
 ## Additional Information
 👩‍💻 I'm currently working on flutter.
 
-🧠 I'm currently learning clean architechture and bloc.
+🧠 I build with clean architecture and BLoC.
 
 👯‍♀️ I'm looking to collaborate on open-source Flutter projects that focus on educational applications.
 
@@ -55,7 +55,7 @@ Looking forward to embarking on this exciting journey with you! 😄
 
 😄 Pronouns... He/Him.
 
-⚡️ Fun fact... I'm 18 years old and I start coding when I was 14.
+⚡️ Fun fact... I started coding when I was 14.
 
 ## Contact
 
