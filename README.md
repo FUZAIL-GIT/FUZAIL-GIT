@@ -1,6 +1,6 @@
 # Hi, I'm Mohammad Fuzail Zaman! 👋
 
-Welcome to my GitHub profile! I'm a dedicated Flutter developer with over 4 years of experience in mobile application development. I also work on backends with Node.js and Firebase.
+Welcome to my GitHub profile! I'm a dedicated Flutter developer with 5+ years of experience in mobile application development. I also work on backends with Node.js and Firebase.
 
 I've worked with clients on projects across various domains, and I'm currently building personal projects and automating repetitive tasks. I enjoy solving real-world problems and learning new skills, and I'm always open to connecting and collaborating.
 
@@ -17,7 +17,7 @@ My expertise spans a range of areas that contribute to crafting holistic and eff
 - **Figma (Software)**: Familiarity with Figma for collaborative design and prototyping.
 - **Front-End Development**: Proficient in front-end development practices that enhance the overall user experience.
 - **REST APIs**: Skilled in designing and implementing RESTful APIs to facilitate smooth communication between frontend and backend.
-- **Mobile Application Development**: A year's worth of experience in developing mobile applications that cater to diverse needs.
+- **Mobile Application Development**: 5+ years of experience in developing mobile applications that cater to diverse needs.
 - **Object-Oriented Programming (OOP)**: Strong foundation in OOP principles, contributing to well-structured and maintainable codebases.
 
 ## 🔗 Links
@@ -30,7 +30,7 @@ My expertise spans a range of areas that contribute to crafting holistic and eff
 ## Additional Information
 👩‍💻 I'm currently working on flutter.
 
-🧠 I'm currently learning clean architechture and bloc.
+🧠 I build with clean architecture and BLoC.
 
 👯‍♀️ I'm looking to collaborate on open-source Flutter projects that focus on educational applications.
 
@@ -40,7 +40,7 @@ My expertise spans a range of areas that contribute to crafting holistic and eff
 
 😄 Pronouns... He/Him.
 
-⚡️ Fun fact... I'm 18 years old and I start coding when I was 14.
+⚡️ Fun fact... I started coding when I was 14.
 
 ## Contact
 
